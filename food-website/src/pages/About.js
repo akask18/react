@@ -28,7 +28,11 @@ const About = () => {
       Welcome to Food Website
      </Typography>
      <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi perspiciatis rerum saepe voluptatibus corrupti odit et aliquid, quasi excepturi atque non distinctio, pariatur quaerat culpa delectus alias nesciunt magni? Voluptates, consequuntur corporis alias, ea quaerat exercitationem tempore ullam vitae dignissimos aut nisi, facilis esse sit necessitatibus aspernatur perspiciatis explicabo culpa. Eligendi possimus excepturi magnam, voluptatum ab, quibusdam recusandae libero doloremque harum iure, repellendus nam sunt expedita? Pariatur ipsam incidunt ut officia ipsum vitae eum, assumenda reprehenderit cupiditate magni fugiat sed aliquam! Autem magni officiis voluptatum incidunt dicta nesciunt explicabo deserunt eos non rerum. Voluptatum quae tempora, aut minus laudantium tenetur?
+      Nepal’s go-to destination for food lovers!
+
+We are a passionate team dedicated to connecting people across Nepal with delicious meals, local flavors, and the best of what our diverse food culture has to offer. Whether you're craving a quick momo fix, exploring authentic Newari dishes, or discovering new restaurants around Kathmandu, Pokhara, or beyond — we’re here to make your food journey simple, fast, and flavorful.
+
+
      </p>
      <br></br>
      <p>

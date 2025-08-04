@@ -16,28 +16,28 @@ export const MenuList = [
 
        {
     name:'Chowmein',
-    description:'it is one of the famous chowmein in birgunj',
+    description:'Nepalese Chowmein take a taste of local Nepalese cooked Chowmein',
     image:Chowmein,
     price:120
     },
 
         {
     name:'Biryani',
-    description:'it is one of the famous biryani in birgunj',
+    description:'Hydrabad Biryani, site in Nepal and eat Hydrabad Famous food',
     image:Biryani,
     price:150
     },
 
         {
     name:'Chatpate',
-    description:'it is one of the famous chatpate in birgunj',
+    description:'Madhesi chatpate, masala and magic',
     image:Chatpate,
     price:50
     },
 
         {
     name:'ChickenLeg',
-    description:'it is one of the famous chicken in birgunj',
+    description:'Taste is known as chickenleg pice',
     image:ChickenLeg,
     price:300
     },
@@ -51,7 +51,7 @@ export const MenuList = [
 
         {
     name:'Montang',
-    description:'it is one of the famous montang in birgunj',
+    description:'new dis with amazine ',
     image:Montang,
     price:150
     }

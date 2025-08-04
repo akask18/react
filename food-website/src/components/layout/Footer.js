@@ -30,7 +30,7 @@ const Footer = () => {
                 fontSize: '1rem',
             }
         }}>
-            All Rights Reserved &copy; CloudsNepalweb
+            All Rights Reserved &copy; FoodWebsite
         </Typography>
     </Box> 
     </>

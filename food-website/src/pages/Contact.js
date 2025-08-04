@@ -53,14 +53,14 @@ const Contact = () => {
               <TableRow>
                 <TableCell>
                   <EmailIcon sx={{color:'blue',pt:1}}/>
-                  cloudsnepalweb@gmail.com
+                  akashcky24@gmail.com
                 </TableCell>
               </TableRow>
 
               <TableRow>
                 <TableCell>
                   <PhoneIcon sx={{color:'green',pt:1}}/>
-                  +9779810684545
+                  +9779821880219
                 </TableCell>
               </TableRow>
             </TableBody>
